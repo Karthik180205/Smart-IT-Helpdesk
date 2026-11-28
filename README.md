@@ -239,3 +239,64 @@ It also introduces JSON processing, FAQ-based knowledge retrieval, and rule-base
 The project provides practical experience in data analysis, reporting, automation, introductory AI concepts, and version control.
 
 ##git
+
+##Git, GitHub and CI/CD
+
+##Objective
+To practise version control, collaborative development workflows and automated Python testing using Git, GitHub and GitHub Actions.
+
+### Activities Completed
+
+1. Initialized the local Git repository.
+2. Configured `.gitignore` to exclude unnecessary files.
+3. Created commits to track project changes.
+4. Created and worked with feature branches.
+5. Merged feature branch changes into `main`.
+6. Created a GitHub repository and connected it to the local repository.
+7. Pushed project files to GitHub.
+8. Created a Pull Request and merged the feature branch.
+9. Configured GitHub Actions using a YAML workflow.
+10. Created Python unit tests using the `unittest` framework.
+11. Identified and corrected a Wi-Fi classification issue.
+12. Verified that the automated CI workflow completed successfully.
+
+### CI/CD Verification
+
+| Verification | Result |
+|---|---|
+| Python version setup | Successful |
+| Python syntax compilation | Successful |
+| Unit tests discovered | 6 |
+| Unit tests passed | 6 |
+| Unit tests failed | 0 |
+| GitHub Actions workflow | Passed |
+
+### Final Git Verification
+
+Command:
+
+```bash
+git status
+```
+
+Output:
+
+```text
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+```
+
+### Learning Outcomes
+
+- Understood Git repository management and version control.
+- Practised branching, committing, merging and pushing.
+- Understood GitHub Pull Request workflows.
+- Learned how to configure a basic CI pipeline.
+- Practised automated testing with Python.
+- Learned how to identify and resolve CI workflow failures.
+
+### Conclusion
+
+The Git and GitHub practical was completed successfully. The Smart IT Helpdesk project is available in the GitHub repository, and the GitHub Actions workflow successfully executed the Python syntax checks and all six unit tests.
