@@ -237,3 +237,5 @@ The Smart IT Helpdesk Analytics & Assistant project demonstrates how Python, SQL
 It also introduces JSON processing, FAQ-based knowledge retrieval, and rule-based agent workflows.
 
 The project provides practical experience in data analysis, reporting, automation, introductory AI concepts, and version control.
+
+##git
