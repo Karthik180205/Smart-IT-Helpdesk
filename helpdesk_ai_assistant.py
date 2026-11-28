@@ -79,6 +79,8 @@ faq = {
 }
 def search_faq(question):
     question = question.lower()
+    question = question.replace("wi-fi", "wifi")
+    question = question.replace("wi fi", "wifi")
     for topic, details in faq.items():
         for keyword in sorted(details["keywords"],key=len,reverse=True):
             if keyword in question:
@@ -104,6 +106,8 @@ def faq_retrieval():
 
 def classify_issue(question):
     question = question.lower()
+    question = question.replace("wi-fi", "wifi")
+    question = question.replace("wi fi", "wifi")
     if (
         "wifi" in question
         or "internet" in question
